@@ -2,6 +2,8 @@
  <img width="126" height="150" alt="logoES" src="https://github.com/user-attachments/assets/e1757c71-1650-4faa-bfc3-d8aaab8fc508" /> <text>NIGHTSky<text/>
 ***
 
+<span style="font-size:20px">Palavra maior</span>
+
 Plataforma de comércio e troca digital voltado para jogos
 ### Qual problema ou necessidade o produto busca resolver?
 
