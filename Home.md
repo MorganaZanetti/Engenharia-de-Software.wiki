@@ -1,6 +1,25 @@
-# NIGHTSky - plataforma de comércio e troca digital voltado para jogos
+***
+# <img width="148" height="150" alt="logoES" src="https://github.com/user-attachments/assets/e1757c71-1650-4faa-bfc3-d8aaab8fc508" />   NIGHTSky
 
- Projeto de Engenharia de Software realizado por:
+NIGHTSky - plataforma de comércio e troca digital voltado para jogos
+### Qual problema ou necessidade o produto busca resolver?
+
+O projeto busca desenvolver um comércio digital votada para compra e troca jogos online. A proposta é atender à demanda crescente por aquisição de jogos digitais e ao mesmo tempo oferece a possibilidade de trocar títulos entre usuários, expandindo a interação entre a comunidade e agregar valor para jogos que já foram finalizados ou indesejados.
+
+### Quem serão os usuários finais do produto?
+
+Desenvolvedores e qualquer usuário interessado no mundo dos jogos.
+
+### Quais são as funcionalidades mínimas para o produto funcionar?
+
+Os desenvolvedores poderão cadastrar os seus jogos. Os usuários poderão visualizar as avaliações nas paginas dos jogos, visualizar o carrinho de compra com os jogos que deseja comprar e realizar a compra, e poderão ver em sua biblioteca pessoal todos os jogos comprados em sua conta. 
+
+### Qual o diferencial do produto em relação a concorrentes ou soluções alternativas?
+
+Permite a troca de jogos não desejados ou zerados que estão parados na biblioteca com outros jogadores da comunidade. 
+
+
+## Projeto de Engenharia de Software realizado por:
 
 *  Orlando Nagrockis Bertholdo RA: 24.223.003-5
 
@@ -10,18 +29,6 @@
 
 *  Lorenzo Colonnese Chiganças RA: 24.223.085-2
 
-## Qual problema ou necessidade o produto busca resolver?
 
-O projeto busca desenvolver um comércio digital votada para compra e troca jogos online. A proposta é atender à demanda crescente por aquisição de jogos digitais e ao mesmo tempo oferece a possibilidade de trocar títulos entre usuários, expandindo a interação entre a comunidade e agregar valor para jogos que já foram finalizados ou indesejados.
 
-## Quem serão os usuários finais do produto?
 
-Desenvolvedores e qualquer usuário interessado no mundo dos jogos.
-
-## Quais são as funcionalidades mínimas para o produto funcionar?
-
-Os desenvolvedores poderão cadastrar os seus jogos. Os usuários poderão visualizar as avaliações nas paginas dos jogos, visualizar o carrinho de compra com os jogos que deseja comprar e realizar a compra, e poderão ver em sua biblioteca pessoal todos os jogos comprados em sua conta. 
-
-## Qual o diferencial do produto em relação a concorrentes ou soluções alternativas?
-
-Permite a troca de jogos não desejados ou zerados que estão parados na biblioteca com outros jogadores da comunidade. 
