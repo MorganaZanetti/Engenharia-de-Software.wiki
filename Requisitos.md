@@ -22,4 +22,6 @@ Data: 22/08/2025
 
 ### Requisitos Não Funcionais
 
+### Restrições Técnicas 
+
 ### Regras de Negócio
