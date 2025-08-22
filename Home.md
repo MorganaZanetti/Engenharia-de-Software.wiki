@@ -1,5 +1,5 @@
 ***
- <img width="126" height="150" alt="logoES" src="https://github.com/user-attachments/assets/e1757c71-1650-4faa-bfc3-d8aaab8fc508" /> <span style="font-size:20px">### NIGHTSky<span/>
+ <img width="126" height="150" alt="logoES" src="https://github.com/user-attachments/assets/e1757c71-1650-4faa-bfc3-d8aaab8fc508" /> <text>NIGHTSky<text/>
 ***
 
 Plataforma de comércio e troca digital voltado para jogos
@@ -22,10 +22,10 @@ Permite a troca de jogos não desejados ou zerados que estão parados na bibliot
 
 ## Projeto de Engenharia de Software realizado por:
 
-*  Orlando Nagrockis Bertholdo RA: 24.223.003-5
-
-*  Paulo Gabriel Gonçalves Leme RA: 24.123.075-4
+*  Lorenzo Colonnese Chiganças RA: 24.223.085-2
 
 *  Morgana Rodrigues Zanetti RA: 24.223.010-0
 
-*  Lorenzo Colonnese Chiganças RA: 24.223.085-2
+*  Orlando Nagrockis Bertholdo RA: 24.223.003-5
+
+*  Paulo Gabriel Gonçalves Leme RA: 24.123.075-4
