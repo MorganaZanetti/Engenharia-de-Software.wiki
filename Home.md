@@ -3,7 +3,7 @@
 
 # NIGHTSky 
 
-plataforma de comércio e troca digital voltado para jogos
+Plataforma de comércio e troca digital voltado para jogos
 ### Qual problema ou necessidade o produto busca resolver?
 
 O projeto busca desenvolver um comércio digital votada para compra e troca jogos online. A proposta é atender à demanda crescente por aquisição de jogos digitais e ao mesmo tempo oferece a possibilidade de trocar títulos entre usuários, expandindo a interação entre a comunidade e agregar valor para jogos que já foram finalizados ou indesejados.
