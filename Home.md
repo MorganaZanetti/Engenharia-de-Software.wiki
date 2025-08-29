@@ -25,6 +25,8 @@ Permite a troca de jogos não desejados ou zerados que estão parados na bibliot
 
 ## Projeto de Engenharia de Software realizado por:
 
+* Luís Miguel de Almeida Guertas RA: 24.123.040-8
+
 *  Lorenzo Colonnese Chiganças RA: 24.223.085-2
 
 *  Morgana Rodrigues Zanetti RA: 24.223.010-0
