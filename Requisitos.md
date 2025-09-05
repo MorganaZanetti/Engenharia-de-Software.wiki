@@ -25,11 +25,11 @@ Existem diversos outros sistemas de comercio digital, sendo assim ao invés de c
 ### Perguntas de Entrevista
 | Stakeholder | Pergunta |
 | --- | --- |
-| Desenvolvedor | --- |
+| Desenvolvedor | Você deseja visualizar a quantidade de vezes que o seu jogo foi comprado? |
 | Desenvolvedor | Você deseja adicionar anúncios audiovisuais dos seus jogos em suas respectivas páginas |
 | Desenvolvedor | Você deseja ter a opção de excluir um jogo que já foi cadastrado? |
 | Desenvolvedor | Você gostaria de poder acessar o histórico e a lista de jogos cadastrados na plataforma? |
-| Desenvolvedor / Jogador | --- |
+| Desenvolvedor / Jogador | Você deseja acionar o suporte técnico por e-mail ou telefone? |
 | Jogador | Quais formas de pagamento você gostaria que estivesse disponível? |
 | Jogador | Para um sistema de trocas, você gostaria que mais de um jogo possa ser trocado de uma única vez? |
 | Jogador | Gostaria de acessar a lista de jogos de uma desenvolvedora específica? |
@@ -53,6 +53,9 @@ Existem diversos outros sistemas de comercio digital, sendo assim ao invés de c
 * RF13 – O Sistema deve permitir a publisher a cadastrar um novo jogo na Plataforma.
 * RF14 - O sistema deve permitir que o usuário pesquise jogos dentro da loja digital a partir de palavras-chave inseridas em um campo de busca, retornando uma lista de resultados que contenha o título do jogo ou resultados similares.
 * RF15 - O sistema deve permitir o jogador possa jogar os títulos que ele tenha comprado/adicionado à sua biblioteca.
+* RF16 - O sistema deve permitir o usuário escrever avaliações dos jogos que comprou.
+* RF17 - O sistema deve permitir que o(s) desenvolvedor(es) façam atualizações dos seus jogos.
+* RF18 - O sistema deve possuir um prompt para confirmação de compra que apareça para o jogador após preencher todas as informações de compra e o mesmo clicar em "comprar".
 
 ### Requisitos Não Funcionais
 * RNF1 – O sistema deve possuir capacidade inicial de 10.000 usuários simultâneos sem afetar negativamente o desempenho.
@@ -68,16 +71,14 @@ Existem diversos outros sistemas de comercio digital, sendo assim ao invés de c
 ### Restrições Técnicas
 * RT1 – O sistema deve ser desenvolvido em HTML/CSS/JavaScript.
 * RT2 – O sistema deve utilizar MongoDB.
-* RT3 - 
-* RT4 – O sistema deve rodar em navegador.
-* RT5 – O sistema deve ser implementado em JavaScript, sem utilizar outros frameworks como react.
+* RT3 – O sistema deve rodar em navegador.
+* RT4 – O sistema deve ser implementado em JavaScript, sem utilizar outros frameworks como react.
 
 ### Regras de Negócio
 * RN1 – Um jogo só pode ser comprado uma vez por conta (RF4).
 * RN2 – Um e-mail só pode estar vinculado a um e apenas um usuário cadastrado (RF1).
-* RN3 – 
-* RN4 – O sistema deve possuir um prompt para confirmação de compra que apareça para o jogador após preencher todas as informações de compra e o mesmo clicar em "comprar".
-* RN5 – Novos jogos só podem ser adicionados ao catalogo pelas publishers (RF12).
-* RN6 – Toda transação feita pelo usuário deve ser registrada com data e hora (RF11).
-* RN7 – Um usuário só pode realizar a troca de um jogo que ele possui na biblioteca (RF8).
-* RN8 – A troca deve ser aceita por ambos usuários para ser realizada (RF8).
+* RN3 – O sistema deve impedir a compra de jogos enquanto o jogador não confirmar a transação (RF18).
+* RN4 – Novos jogos só podem ser adicionados ao catalogo pelas publishers (RF12).
+* RN5 – Toda transação feita pelo usuário deve ser registrada com data e hora (RF11).
+* RN6 – Um usuário só pode realizar a troca de um jogo que ele possui na biblioteca (RF8).
+* RN7 – A troca deve ser aceita por ambos usuários para ser realizada (RF8).
