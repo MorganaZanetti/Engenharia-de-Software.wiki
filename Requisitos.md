@@ -23,7 +23,6 @@ Existem diversos outros sistemas de comercio digital, sendo assim ao invés de c
 | Jogador | Comprar, jogar e trocar jogos | Avaliar produtos, vasta biblioteca de jogos disponíveis, segurança de dados, comunicação com suporte da plataforma, preços acessíveis, múltiplas formas de pagamento, interação entre usuários |
 | Publisher de jogos | Publicar os jogos criados pelos desenvolvedores | Lucro, espera que os jogos cadastrados sejam recomendados para os usuários |
 
-
 ### Perguntas de Entrevista
 | Stakeholder | Pergunta |
 | --- | --- |
