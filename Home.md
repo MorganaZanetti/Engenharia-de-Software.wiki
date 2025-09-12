@@ -16,7 +16,7 @@ O projeto busca desenvolver um comércio digital votada para compra e troca jogo
 
 ### Quem serão os usuários finais do produto?
 
-Desenvolvedores e qualquer usuário interessado no mundo dos jogos.
+Desenvolvedores, publisher e qualquer usuário interessado no mundo dos jogos.
 
 ### Quais são as funcionalidades mínimas para o produto funcionar?
 
