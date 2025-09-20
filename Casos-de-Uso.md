@@ -157,19 +157,19 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | --- | --- |
 | Função | Permite que a publisher cadastre um novo jogo na plataforma |
 | Atores | Publisher |
-| Pré-condição | • O usuário deve estar logado no sistema para realizar o cadastro. <br/> • O jogo a ser adicionado não deve estar cadastrado no sistema. |
+| Pré-condição | • A publisher deve estar logada no sistema para realizar o cadastro. <br/> • O jogo a ser adicionado não deve estar cadastrado no sistema. |
 | Pós-condição | • O sistema salva os dados do jogo registrado no banco de dados. <br/> • O jogo é adicionado no catálogo da plataforma. |
 | Fluxo Principal | 1. A publisher acessa a funcionalidade “Cadastrar Jogo” <br/> 2. O sistema solicita as informações sobre o jogo e o abre um campo para envio do arquivo (título, descrição, banner, nome dos desenvolvedores ou equipe desenvolvedora, valor). <br/> 3. A publisher confirma o cadastro do jogo. <br/> 4. O sistema realiza a validação dos dados <br/> 5. O sistema salva os dados e adiciona o jogo ao catálogo. <br/> 6. O sistema envia confirmação de cadastro a publisher. |
 | Fluxo Alternativo | |
 | Fluxo de Exceção | • 4a. Se a publisher não preencher todas as informações solicitadas para a realização do cadastro, o sistema exibe uma mensagem informando que o usuário precisa preencher todas as informações e destaca que alguns campos estão vazios <br/> • O fluxo retorna ao passo 2 do fluxo principal. <br/> • 4b. Se a conexão do sistema com o servidor falhar, o sistema exibe uma mensagem indicando que houve erro de conexão. <br/> • O fluxo retorna ao passo 3 do fluxo principal |
 
 
-| Identificação | UC16 - |
+| Identificação | UC16 - Verificar número de vendas |
 | --- | --- |
-| Função | |
-| Atores | |
-| Pré-condição | |
+| Função | Permite que a publisher visualize quantas vezes um determinado jogo foi vendido |
+| Atores | Publisher |
+| Pré-condição | • A publisher deve estar logada no sistema <br/> • O jogo o qual a publisher deseja visualizar o número de vendas deve estar no catálogo da plataforma. <br/> • A publisher deve estar logada no sistema para poder acessar a quantidade de vendas de um determinado jogo. |
 | Pós-condição | |
-| Fluxo Principal | |
+| Fluxo Principal | 1. A publisher procura o jogo desejado manualmente pelo catálogo ou pesquisa o título pela barra de pesquisa <br/> 2. O funcionário da publisher seleciona o jogo, desta forma indo para a página do jogo. <br/> 3. Na página do jogo, a publisher consegue visualizar quantas vezes o jogo foi comprado |
 | Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Fluxo de Exceção | • 2a. Se o jogo em específico não estiver cadastrado na plataforma, o sistema deve exibir uma mensagem para avisar que o jogo não foi encontrado. <br/> • O fluxo retorna para o passo 2 do fluxo principal. |
