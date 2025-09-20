@@ -56,7 +56,6 @@ Existem diversos outros sistemas de comercio digital, sendo assim ao invés de c
 * RF15 - O sistema deve permitir o jogador possa jogar os títulos que ele tenha comprado/adicionado à sua biblioteca.
 * RF16 - O sistema deve permitir o usuário escrever avaliações dos jogos que comprou.
 * RF17 - O sistema deve permitir que o(s) desenvolvedor(es) façam atualizações dos seus jogos.
-* RF18 - O sistema deve possuir um prompt para confirmação de compra que apareça para o jogador após preencher todas as informações de compra e o mesmo clicar em "comprar".
 
 ### Requisitos Não Funcionais
 * RNF1 – O sistema deve possuir capacidade inicial de 10.000 usuários simultâneos sem afetar negativamente o desempenho.
@@ -78,8 +77,11 @@ Existem diversos outros sistemas de comercio digital, sendo assim ao invés de c
 ### Regras de Negócio
 * RN1 – Um jogo só pode ser comprado uma vez por conta (RF4).
 * RN2 – Um e-mail só pode estar vinculado a um e apenas um usuário cadastrado (RF1).
-* RN3 – O sistema deve impedir a compra de jogos enquanto o jogador não confirmar a transação (RF18).
-* RN4 – Novos jogos só podem ser adicionados ao catalogo pelas publishers (RF12).
-* RN5 – Toda transação feita pelo usuário deve ser registrada com data e hora (RF11).
-* RN6 – Um usuário só pode realizar a troca de um jogo que ele possui na biblioteca (RF8).
-* RN7 – A troca deve ser aceita por ambos usuários para ser realizada (RF8).
+* RN3 – Novos jogos só podem ser adicionados ao catalogo pelas publishers (RF12).
+* RN4 – Toda transação feita pelo usuário deve ser registrada com data e hora (RF11).
+* RN5 – Um usuário só pode realizar a troca de um jogo que ele possui na biblioteca (RF8).
+* RN6 – A troca deve ser aceita por ambos usuários para ser realizada (RF8).
+* RN7 - O jogador só pode avaliar um jogo que ele possuir em sua biblioteca (RF16).
+* RN8 - O jogador só pode enviar solicitação de amizade para outro jogador cadastrado (RF6).
+* RN9 - O jogador não pode enviar múltiplas solicitações de amizade para um outro mesmo jogador (RF6).
+* RN10 - Somente o desenvolvedor cujo nome foi vinculado ao jogo pela publisher pode atualizar os arquivos desse jogo (RF17).
