@@ -72,10 +72,11 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | --- | --- |
 | Função | Permite que o jogador faça uma avaliação de um jogo comprado anteriormente |
 | Atores | Jogador |
-| Pré-condição | 1. pa |
-|  | 1. pa |
-| Pós-condição | --- |
-| Fluxo principal | --- |
+| Pré-condição | - O jogador precisa estar autenticado no sistema <br/> - O jogador precisa possuir o jogo em sua biblioteca <br/>  - O jogador precisa ter inicializado o jogo ao menos uma vez |
+| Pós-condição | - A avaliação é registrada no sistema <br/> - A avaliação passa a estar disponível para outros jogadores visualizarem |
+| Fluxo principal | 1. O jogador acessa sua biblioteca de jogos <br/> 2. O jogador seleciona o jogo que deseja avaliar <br/> 3. O sistema exibe a pagina do jogo com opção de avaliar <br/> 4. O jogador escolha se a avaliação é negativa ou positiva e escreve sua avaliação <br/> 5. O jogador confirma a avaliação <br/> 6. O sistema registra a avaliação no banco de dados <br/> 7. A avaliação é confirmada e passa a aparecer para outros jogadores |
+| Fluxo Alternativo | |
+| Fluxo de Exceção | - 5a. Se o jogador não preencher o campo da avaliação, o sistema exibe uma mensagem dizendo que o campo não foi preenchido <br/> - 6a. Se houver falha de conexão com o servidor o registro da avaliação não vai acontecer, o sistema irá exibir uma mensagem de erro e pedir para o jogador tentar novamente <br/> - O fluxo retorna ao passo 3 do fluxo principal |
 
 
 | Identificação | UC14 - |
