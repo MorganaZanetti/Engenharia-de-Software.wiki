@@ -43,15 +43,15 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo de Exceção | • 3a. Se o nome de jogo que o jogador escrever não for encontrado o sistema mostra uma mensagem dizendo que o jogo não foi encontrado <br/> • Retorna ao passo 3 do fluxo principal |
 
 
-| Identificação | UC04 - |
+| Identificação | UC04 - Adicionar jogo ao carrinho |
 | --- | --- |
-| Função | |
-| Atores | |
-| Pré-condição | |
+| Função | Permite que o jogador adicione um jogo ao carrinho |
+| Atores | Jogador |
+| Pré-condição | • O jogador deve estar logado na plataforma. <br/> • O jogo deve estar no catálogo da plataforma. |
 | Pós-condição | |
-| Fluxo Principal | |
+| Fluxo Principal | 1. O jogador procura o jogo manualmente no catálogo ou pesquisa o título pela barra de pesquisa. <br/> 2. O jogador seleciona o jogo <br/> 3. Na página do jogo, o jogador seleciona a opção de adicionar o jogo ao carrinho. |
 | Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Fluxo de Exceção | • 1a. Se o jogo em específico não estiver cadastrado na plataforma, o sistema deve exibir uma mensagem para avisar que o jogo não foi encontrado. <br/> • O fluxo retorna para o passo 1 do fluxo principal. |
 
 
 | Identificação | UC05 - |
