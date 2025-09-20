@@ -109,15 +109,15 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo de Exceção | |
 
 
-| Identificação | UC08 - |
+| Identificação | UC08 - Jogar Jogos |
 | --- | --- |
-| Função | |
-| Atores | |
-| Pré-condição | |
+| Função | O jogador pode jogar o jogo que ele comprou. |
+| Atores | Jogador |
+| Pré-condição | • O jogador tem que estar autenticado no sistema <br/> • O jogo tem que pertencer a biblioteca do jogador |
 | Pós-condição | |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Fluxo Principal | 1. O jogador acessa a sua biblioteca de jogos. <br/> 2. O jogador seleciona o jogo que ele deseja jogar e clica nele e aparecera uma tela onde tem o botão de jogar. <br/> 3. O jogador tem a opção de clicar no botão jogar. <br/> 4. O jogo vai abrir caso o jogador clique em jogar. <br/> 5. O jogador começa a jogar o jogo. |
+| Fluxo Alternativo | • 3a. Caso o jogador não queira jogar o jogo selecionado ele pode clicar no botão voltar que redireciona o jogador para a biblioteca onde ele pode selecionar o mesmo jogo ou algum outro jogo ele volta <br/> • Retorna ao passo 1 do fluxo principal |
+| Fluxo de Exceção | • 4a. Caso ocorra um erro na inicialização do jogo, o sistema exibirá uma mensagem dizendo que ocorreu um erro. <br/> • Retorna o passo 2 do fluxo principal |
 
 
 | Identificação | UC09 - |
