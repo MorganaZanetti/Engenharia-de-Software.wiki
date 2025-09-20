@@ -54,28 +54,6 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo de Exceção | • 1a. Se o jogo em específico não estiver cadastrado na plataforma, o sistema deve exibir uma mensagem para avisar que o jogo não foi encontrado. <br/> • O fluxo retorna para o passo 1 do fluxo principal. |
 
 
-| Identificação | UC05 - |
-| --- | --- |
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
-
-
-| Identificação | UC04 - |
-| --- | --- |
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
-
-
 | Identificação | UC05 - Visualizar Carrinho |
 | --- | --- |
 | Função | O jogador pode acessar o carrinho de compras e visualizar o que tem nele. |
@@ -142,15 +120,15 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo de Exceção | • 5a. Se o jogador não preencher o campo da avaliação, o sistema exibe uma mensagem dizendo que o campo não foi preenchido <br/> • 6a. Se houver falha de conexão com o servidor o registro da avaliação não vai acontecer, o sistema irá exibir uma mensagem de erro e pedir para o jogador tentar novamente <br/> • O fluxo retorna ao passo 3 do fluxo principal |
 
 
-| Identificação | UC14 - |
+| Identificação | UC14 - Atualizar jogo |
 | --- | --- |
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
+| Função | Permite que o desenvolvedor atualize os jogos, tanto para corrigir possíveis bugs e glitches quanto para adicionar novas funcionalidades (features) para os jogadores |
+| Atores | Desenvolvedor |
+| Pré-condição | • O desenvolvedor deve estar autenticado no sistema. <br/> • O jogo já foi publicado na loja. <br/> • O desenvolvedor está descrito como desenvolvedor do jogo que deseja atualizar na pagina do jogo |
+| Pós-condição | • Uma nova build do jogo está publicada, substituindo a versão antiga nas bibliotecas dos jogadores e sendo agora a versão vendida. |
+| Fluxo Principal | 1. O desenvolvedor acessa a lista de jogos em que ele está listado como desenvolvedor <br/> 2. O desenvolvedor seleciona o jogo que deseja atualizar <br/> 3. O desenvolvedor seleciona a opção de atualizar jogo <br/> 4. O desenvolvedor publica a versão nova do jogo <br/> 5. O sistema registra a nova versão do jogo e substitui a anterior <br/> 6. A nova versão do jogo passa a ser a disponível na biblioteca dos jogadores e no catálogo de jogos |
 | Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Fluxo de Exceção | • 1a. Os servidores da loja estão em manutenção, e por isso o desenvolvedor não consegue enviar à nova build do jogo para substituir a antiga. |
 
 
 | Identificação | UC15 - Cadastrar jogo |
