@@ -10,22 +10,22 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 ## Tabela de Rastreabilidade: Requisitos vs Casos de Uso
 | Requisito | Caso de Uso |
 | --- | --- |
-| Requisito | UC-01 |
-| Requisito | UC-02 |
-| Requisito | UC-03 |
-| Requisito | UC-04 |
-| Requisito | UC-05 |
-| Requisito | UC-06 |
-| Requisito | UC-07 |
-| Requisito | UC-08 |
-| Requisito | UC-09 |
-| Requisito | UC-10 |
-| Requisito | UC-11 |
-| Requisito | UC-12 |
-| Requisito | UC-13 |
-| Requisito | UC-14 |
-| Requisito | UC-15 |
-| Requisito | UC-16 |
+| RF01 | UC-01 |
+| RF02 | UC-02 |
+| RF14 | UC-03 |
+| RF04 | UC-04 |
+| RF04 | UC-05 |
+| RF02 | UC-06 |
+| RF09 | UC-07 |
+| RF15 | UC-08 |
+| RF06 | UC-09 |
+| RF02 | UC-10 |
+| RF02 | UC-11 |
+| RF02 | UC-12 |
+| RF16 | UC-13 |
+| RF17 | UC-14 |
+| RF13 | UC-15 |
+| RF10 | UC-16 |
 
 
 ## Descrição dos Casos de Uso
@@ -65,8 +65,13 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | --- | --- |
 
 
-| Identificação | UC13 - |
+| Identificação | UC13 - Avaliar Jogo |
 | --- | --- |
+| Função | Permite que o jogador faça uma avaliação de um jogo comprado anteriormente |
+| Atores | Jogador |
+| Pré-condição | --- |
+| Pós-condição | --- |
+| Fluxo principal | --- |
 
 
 | Identificação | UC14 - |
