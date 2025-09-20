@@ -168,7 +168,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | --- | --- |
 | Função | Permite que a publisher visualize quantas vezes um determinado jogo foi vendido |
 | Atores | Publisher |
-| Pré-condição | • A publisher deve estar logada no sistema <br/> • O jogo o qual a publisher deseja visualizar o número de vendas deve estar no catálogo da plataforma. <br/> • A publisher deve estar logada no sistema para poder acessar a quantidade de vendas de um determinado jogo. |
+| Pré-condição | • A publisher deve estar logada no sistema <br/> • O jogo o qual a publisher deseja visualizar o número de vendas deve estar no catálogo da plataforma. |
 | Pós-condição | |
 | Fluxo Principal | 1. A publisher procura o jogo desejado manualmente pelo catálogo ou pesquisa o título pela barra de pesquisa <br/> 2. O funcionário da publisher seleciona o jogo, desta forma indo para a página do jogo. <br/> 3. Na página do jogo, a publisher consegue visualizar quantas vezes o jogo foi comprado |
 | Fluxo Alternativo | |
