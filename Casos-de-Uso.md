@@ -153,15 +153,15 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo de Exceção | |
 
 
-| Identificação | UC15 - |
+| Identificação | UC15 - Cadastrar jogo |
 | --- | --- |
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
+| Função | Permite que a publisher cadastre um novo jogo na plataforma |
+| Atores | Publisher |
+| Pré-condição | • O usuário deve estar logado no sistema para realizar o cadastro. <br/> • O jogo a ser adicionado não deve estar cadastrado no sistema. |
+| Pós-condição | • O sistema salva os dados do jogo registrado no banco de dados. <br/> • O jogo é adicionado no catálogo da plataforma. |
+| Fluxo Principal | 1. A publisher acessa a funcionalidade “Cadastrar Jogo” <br/> 2. O sistema solicita as informações sobre o jogo e o abre um campo para envio do arquivo (título, descrição, banner, nome dos desenvolvedores ou equipe desenvolvedora, valor). <br/> 3. A publisher confirma o cadastro do jogo. <br/> 4. O sistema realiza a validação dos dados <br/> 5. O sistema salva os dados e adiciona o jogo ao catálogo. <br/> 6. O sistema envia confirmação de cadastro a publisher. |
 | Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Fluxo de Exceção | • 4a. Se a publisher não preencher todas as informações solicitadas para a realização do cadastro, o sistema exibe uma mensagem informando que o usuário precisa preencher todas as informações e destaca que alguns campos estão vazios <br/> • O fluxo retorna ao passo 2 do fluxo principal. <br/> • 4b. Se a conexão do sistema com o servidor falhar, o sistema exibe uma mensagem indicando que houve erro de conexão. <br/> • O fluxo retorna ao passo 3 do fluxo principal |
 
 
 | Identificação | UC16 - |
