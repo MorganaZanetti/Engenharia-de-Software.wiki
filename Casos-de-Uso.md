@@ -76,15 +76,15 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo de Exceção | • 6a. Se o sistema de pagamento externo estiver indisponível, o sistema exibe uma mensagem informando o jogador e pede para que tente novamente mais tarde <br/> • 6b Se o jogador não possuir saldo o suficiente para realizar a compra, o sistema exibe uma mensagem dizendo que não foi possível <br/> • Retorna para o passo 2 do fluxo principal |
 
 
-| Identificação | UC07 - |
+| Identificação | UC07 - Trocar Jogos |
 | --- | --- |
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Função | Permite a troca de jogos entre amigos dentro da plataforma. |
+| Atores | Jogador |
+| Pré-condição | • O jogador deve estar autenticado no sistema <br/> • O jogador deve possui o usuário com o qual quer trocar o jogo em sua lista de amigos <br/> • Ambos os jogados devem possuir os jogos que querem trocar em sua biblioteca |
+| Pós-condição | • O sistema registra a troca de jogos <br/> • O jogo que o jogador A ofereceu para o jogador B é removido da biblioteca do jogador A e adicionado à biblioteca do jogador B, enquanto que o mesmo ocorre para o jogo proposto pelo jogador B ao jogador A. |
+| Fluxo Principal | 1. O jogador seleciona a opção de trocar jogo. <br/> 2. O sistema exibe a lista de amigos do jogador e pede para ele selecionar o amigo com o qual deseja realizar a troca. <br/>  3. O jogador seleciona o amigo. <br/> 4. O jogador escolhe o jogo que deseja enviar para o amigo e qual jogo deseja receber. <br/> 5. O jogador seleciona para enviar a solicitação. <br/> 6. O sistema envia a solicitação para o amigo do jogador. <br/> 7. O amigo do jogador aceita a solicitação. <br/> 8. O sistema realiza e registra a troca de jogos. <br/> 9. O sistema exibe uma mensagem dizendo que a troca foi realizada para ambos usuários. <br/> 10. Os jogos são trocados entre as bibliotecas de ambos usuários. |
+| Fluxo Alternativo | • 7a. O amigo recusa a proposta de troca e enviar uma nova proposta <br/> • Retorna ao passo 6 do fluxo principal |
+| Fluxo de Exceção | • 8a. Se houver um erro ao se conectar com o servidor para realizar a troca o sistema exibe uma mensagem ao jogador que enviou a solicitação dizendo que houve um erro e pedindo para tentar novamente <br/> • Retorna ao passo 4 do fluxo principal |
 
 
 | Identificação | UC08 - Jogar Jogos |
