@@ -1,13 +1,16 @@
-# Casos de Uso
+### Casos de Uso
 Casos de uso são descrições de como os utilizadores (ou outros sistemas) interagem com um sistema para atingir um objetivo, descrevendo uma sequência de ações e um resultado de valor para o utilizador.
 
-“Um caso de uso descreve como um ator externo interage com o sistema para alcançar um objetivo de negócio.”
- - Booch, Rumbaugh e Jacobson
+> “Um caso de uso descreve como um ator externo interage com o sistema para alcançar um objetivo de negócio.”
+> - Booch, Rumbaugh e Jacobson
+***
 
-## Diagrama
+### Diagrama
+<img width="629" height="583" alt="diagrama" src="https://github.com/user-attachments/assets/8365dae6-1646-4f22-944f-85b7693f17d0" />
 
 
-## Tabela de Rastreabilidade: Requisitos vs Casos de Uso
+
+### Tabela de Rastreabilidade: Requisitos vs Casos de Uso
 | Requisito | Caso de Uso |
 | --- | --- |
 | RF01 | UC-01 |
@@ -28,7 +31,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | RF10 | UC-16 |
 
 
-## Descrição dos Casos de Uso
+### Descrição dos Casos de Uso
 | Identificação | UC03 - |
 | --- | --- |
 
@@ -69,7 +72,8 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | --- | --- |
 | Função | Permite que o jogador faça uma avaliação de um jogo comprado anteriormente |
 | Atores | Jogador |
-| Pré-condição | --- |
+| Pré-condição | 1. pa |
+|  | 1. pa |
 | Pós-condição | --- |
 | Fluxo principal | --- |
 
