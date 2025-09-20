@@ -76,15 +76,15 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo de Exceção | |
 
 
-| Identificação | UC05 - |
+| Identificação | UC05 - Visualizar Carrinho |
 | --- | --- |
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
-| Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Função | O jogador pode acessar o carrinho de compras e visualizar o que tem nele. |
+| Atores | Jogador |
+| Pré-condição | • O jogador deve estar autenticado no sistema <br/> • O jogador deve ter adicionado pelo menos um jogo ao carrinho |
+| Pós-condição |  |
+| Fluxo Principal | 1. O jogador clica na opção “Carrinho de compras” <br/> 2. O sistema verifica os itens presentes no carrinho <br/> 3. O sistema exibe a lista de jogos adicionados ao carrinho de compras, mostrando o preço de cada um e o preço total do carrinho |
+| Fluxo Alternativo |  |
+| Fluxo de Exceção | • 2a. Se ocorrer um erro ao verificar os dados do carrinho, o sistema exibe uma mensagem de erro e pede para o jogador tentar novamente <br/> • Retorna ao passo 1 do fluxo principal |
 
 
 | Identificação | UC06 - Pagar jogo |
@@ -120,15 +120,15 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo de Exceção | • 4a. Caso ocorra um erro na inicialização do jogo, o sistema exibirá uma mensagem dizendo que ocorreu um erro. <br/> • Retorna o passo 2 do fluxo principal |
 
 
-| Identificação | UC09 - |
+| Identificação | UC09 - Adicionar Amigos |
 | --- | --- |
-| Função | |
-| Atores | |
-| Pré-condição | |
-| Pós-condição | |
-| Fluxo Principal | |
+| Função | O jogador pode adicionar outros usuários cadastrados na plataforma |
+| Atores | Jogador |
+| Pré-condição | • O jogador tem que estar autenticado no sistema. <br/> • O usuário cujo jogador quer adicionar como amigo deve possuir uma conta no sistema |
+| Pós-condição | • O jogador passa aparecer na lista de amigos |
+| Fluxo Principal | 1. O jogador deve clicar na aba amigos onde ele é redirecionado para uma pagina que aparece a lista de amigos, pedidos de amizades e opção um botão para buscar outros jogadores registrados no sistema. <br/> 2. O jogador vai clicar em buscar usuários e vai aparecer um lugar pra ele digitar o nome do jogador que ele deseja adicionar como amigo. <br/> 3. O jogador vai digitar o nome do jogador e vai clicar em buscar. <br/> 4. Após a busca é só clicar em enviar solicitação de amizade. <br/> 5. Caso ocorra tudo certo o jogador adicionado irá aparecer na lista de amigos. |
 | Fluxo Alternativo | |
-| Fluxo de Exceção | |
+| Fluxo de Exceção | • 3a. Caso o jogador digite um nome de jogador que não existe irá aparecer que não existe nenhum jogador com esse nome. <br/>  • 3b. O jogador pode escrever outro nome e realizar a busca novamente. <br/> • Retorna ao passo 3 do fluxo principal do fluxo |
 
 
 | Identificação | UC13 - Avaliar Jogo |
