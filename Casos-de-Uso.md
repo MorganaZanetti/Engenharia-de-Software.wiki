@@ -32,6 +32,9 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 
 
 ### Descrição dos Casos de Uso
+
+***
+
 | Identificação | UC03 - Pesquisar Jogos |
 | --- | --- |
 | Função | Permite que o jogador pesquise jogos disponíveis no catálogo em busca do jogo que deseja comprar |
@@ -41,6 +44,9 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo Principal | 1. O jogador acessa o catálogo de jogos <br/> 2. O jogador clica na barra de pesquisa <br/> 3. O jogador escreve o nome do jogo desejado <br/> 4. O jogador confirma a pesquisa <br/> 5. O sistema consulta o catálogo de jogos em busca do nome pesquisado <br/> 6. O sistema exibe os jogos que correspondem a pesquisa |
 | Fluxo Alternativo | • 2a. O jogador navega pelo catalogo de jogos ao invés de usar a barra de pesquisa <br/> • Retorna ao passo 1 do fluxo principal |
 | Fluxo de Exceção | • 3a. Se o nome de jogo que o jogador escrever não for encontrado o sistema mostra uma mensagem dizendo que o jogo não foi encontrado <br/> • Retorna ao passo 3 do fluxo principal |
+
+
+***
 
 
 | Identificação | UC04 - Adicionar jogo ao carrinho |
@@ -53,6 +59,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo Alternativo | |
 | Fluxo de Exceção | • 1a. Se o jogo em específico não estiver cadastrado na plataforma, o sistema deve exibir uma mensagem para avisar que o jogo não foi encontrado. <br/> • O fluxo retorna para o passo 1 do fluxo principal. |
 
+***
 
 | Identificação | UC05 - Visualizar Carrinho |
 | --- | --- |
@@ -64,6 +71,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo Alternativo |  |
 | Fluxo de Exceção | • 2a. Se ocorrer um erro ao verificar os dados do carrinho, o sistema exibe uma mensagem de erro e pede para o jogador tentar novamente <br/> • Retorna ao passo 1 do fluxo principal |
 
+***
 
 | Identificação | UC06 - Pagar jogo |
 | --- | --- |
@@ -75,6 +83,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo Alternativo | • 3a. O jogador escolhe a forma de pagamento boleto <br/>  • 3b. O sistema gera o boleto e disponibiliza para o jogador <br/> • 3c. O jogador realiza o pagamento no branco <br/> • 3d. Após o tempo de validação do boleto o sistema confirma o pagamento <br/> • Retorna para o passo 8 do fluxo principal <br/> • 3e. O jogador escolhe a forma de pagamento crédito <br/> • 3f. O sistema solicita os dados do cartão <br/> • 3g. O sistema envia os dados ao sistema externo de pagamento <br/> • 3h. O sistema externo de pagamento aprova a transação <br/> • Retorna para o passo 7 do fluxo principal |
 | Fluxo de Exceção | • 6a. Se o sistema de pagamento externo estiver indisponível, o sistema exibe uma mensagem informando o jogador e pede para que tente novamente mais tarde <br/> • 6b Se o jogador não possuir saldo o suficiente para realizar a compra, o sistema exibe uma mensagem dizendo que não foi possível <br/> • Retorna para o passo 2 do fluxo principal |
 
+***
 
 | Identificação | UC07 - Trocar Jogos |
 | --- | --- |
@@ -86,6 +95,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo Alternativo | • 7a. O amigo recusa a proposta de troca e enviar uma nova proposta <br/> • Retorna ao passo 6 do fluxo principal |
 | Fluxo de Exceção | • 8a. Se houver um erro ao se conectar com o servidor para realizar a troca o sistema exibe uma mensagem ao jogador que enviou a solicitação dizendo que houve um erro e pedindo para tentar novamente <br/> • Retorna ao passo 4 do fluxo principal |
 
+***
 
 | Identificação | UC08 - Jogar Jogos |
 | --- | --- |
@@ -97,6 +107,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo Alternativo | • 3a. Caso o jogador não queira jogar o jogo selecionado ele pode clicar no botão voltar que redireciona o jogador para a biblioteca onde ele pode selecionar o mesmo jogo ou algum outro jogo ele volta <br/> • Retorna ao passo 1 do fluxo principal |
 | Fluxo de Exceção | • 4a. Caso ocorra um erro na inicialização do jogo, o sistema exibirá uma mensagem dizendo que ocorreu um erro. <br/> • Retorna o passo 2 do fluxo principal |
 
+***
 
 | Identificação | UC09 - Adicionar Amigos |
 | --- | --- |
@@ -108,6 +119,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo Alternativo | |
 | Fluxo de Exceção | • 3a. Caso o jogador digite um nome de jogador que não existe irá aparecer que não existe nenhum jogador com esse nome. <br/>  • 3b. O jogador pode escrever outro nome e realizar a busca novamente. <br/> • Retorna ao passo 3 do fluxo principal do fluxo |
 
+***
 
 | Identificação | UC13 - Avaliar Jogo |
 | --- | --- |
@@ -119,6 +131,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo Alternativo | |
 | Fluxo de Exceção | • 5a. Se o jogador não preencher o campo da avaliação, o sistema exibe uma mensagem dizendo que o campo não foi preenchido <br/> • 6a. Se houver falha de conexão com o servidor o registro da avaliação não vai acontecer, o sistema irá exibir uma mensagem de erro e pedir para o jogador tentar novamente <br/> • O fluxo retorna ao passo 3 do fluxo principal |
 
+***
 
 | Identificação | UC14 - Atualizar jogo |
 | --- | --- |
@@ -130,6 +143,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo Alternativo | |
 | Fluxo de Exceção | • 1a. Os servidores da loja estão em manutenção, e por isso o desenvolvedor não consegue enviar à nova build do jogo para substituir a antiga. |
 
+***
 
 | Identificação | UC15 - Cadastrar jogo |
 | --- | --- |
@@ -141,6 +155,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo Alternativo | |
 | Fluxo de Exceção | • 4a. Se a publisher não preencher todas as informações solicitadas para a realização do cadastro, o sistema exibe uma mensagem informando que o usuário precisa preencher todas as informações e destaca que alguns campos estão vazios <br/> • O fluxo retorna ao passo 2 do fluxo principal. <br/> • 4b. Se a conexão do sistema com o servidor falhar, o sistema exibe uma mensagem indicando que houve erro de conexão. <br/> • O fluxo retorna ao passo 3 do fluxo principal |
 
+***
 
 | Identificação | UC16 - Verificar número de vendas |
 | --- | --- |
@@ -151,3 +166,5 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo Principal | 1. A publisher procura o jogo desejado manualmente pelo catálogo ou pesquisa o título pela barra de pesquisa <br/> 2. O funcionário da publisher seleciona o jogo, desta forma indo para a página do jogo. <br/> 3. Na página do jogo, a publisher consegue visualizar quantas vezes o jogo foi comprado |
 | Fluxo Alternativo | |
 | Fluxo de Exceção | • 2a. Se o jogo em específico não estiver cadastrado na plataforma, o sistema deve exibir uma mensagem para avisar que o jogo não foi encontrado. <br/> • O fluxo retorna para o passo 2 do fluxo principal. |
+
+***
