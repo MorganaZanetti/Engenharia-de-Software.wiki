@@ -6,8 +6,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 ***
 
 ### Diagrama
-<img width="629" height="583" alt="diagrama" src="https://github.com/user-attachments/assets/8365dae6-1646-4f22-944f-85b7693f17d0" />
-
+<img width="796" height="816" alt="CASOS DE USO DEF" src="https://github.com/user-attachments/assets/a29f16fa-ff29-4894-9cc5-4d2a5c7d7187" />
 
 
 ### Tabela de Rastreabilidade: Requisitos vs Casos de Uso
