@@ -1,8 +1,14 @@
 # Modelos de Processos de Negócio
 
+#### O que é um processo?
 <p align="justify">
-Os modelos de processo escolhidos para o projeto serão o modelo cascata e o modelo de integração e configuração. Um sistema de venda e troca de jogos possui requisitos bem definidos, como: cadastro e login de usuários, catálogo de jogos para compra, carrinhos de compras, formas de pagamento, sistema de troca, entre outros. A escolha do modelo cascata se dá por conta de ser possível levantar os requisitos com clareza mesmo antes de começar o desenvolvimento.
-Existem diversos outros sistemas de comercio digital, sendo assim ao invés de construir tudo do zero é possível modelar alguns requisitos do sistema a partir de ferramentas já existentes e utilizadas em outros sistemas, por exemplo: carrinho de compras, formas de pagamento, catálogo e modelo do banco de dados. Assim a escolha pelo modelo de integração e configuração ajuda a economizar tempo de desenvolvimento e custo de produção.
+Um processo é um conjunto de atividades ou tarefas, realizadas para atingir um objetivo específico ou entregar um resultado de valor a um cliente ou usuário.
+</p>
+
+#### O que é um processo de negócio?
+<p align="justify">
+Processos de Negócio descrevem os processos essenciais, que entregam valor diretamente ao cliente ou usuário final. Ou seja, é uma sequência de atividades interligadas e estruturadas que transformam insumos (como materiais, informações ou dados) em um produto ou serviço de valor para um cliente ou para outros processos dentro de uma organização. Ele define o "o quê", "como" e "quem" das tarefas, com um objetivo claro, início, fim e resultados definidos, visando a melhoria da eficiência, a entrega de valor e o alcance dos objetivos organizacionais.
+
 </p>
 
 ***
