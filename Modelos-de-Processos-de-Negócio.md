@@ -7,8 +7,7 @@ Um processo é um conjunto de atividades ou tarefas, realizadas para atingir um 
 
 #### O que é um processo de negócio?
 <p align="justify">
-Processos de Negócio descrevem os processos essenciais, que entregam valor diretamente ao cliente ou usuário final. Ou seja, é uma sequência de atividades interligadas e estruturadas que transformam insumos (como materiais, informações ou dados) em um produto ou serviço de valor para um cliente ou para outros processos dentro de uma organização. Ele define o "o quê", "como" e "quem" das tarefas, com um objetivo claro, início, fim e resultados definidos, visando a melhoria da eficiência, a entrega de valor e o alcance dos objetivos organizacionais.
-
+Processos de Negócio descrevem os processos essenciais, que entregam valor diretamente ao cliente ou usuário final. Ou seja, é uma sequência de atividades interligadas e estruturadas que transformam insumos (como materiais, informações ou dados) em um produto ou serviço de valor para um cliente ou para outros processos dentro de uma organização. São atividades interdependentes, ordenadas no tempo e espaço de forma encadeada, que ocorrem como resposta a eventos e que possui um objetivo, início, fim, entradas e saídas bem definidos.
 </p>
 
 ***
