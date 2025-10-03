@@ -53,11 +53,11 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | --- | --- |
 | Função | Permite que o jogador adicione um jogo ao carrinho |
 | Atores | Jogador |
-| Pré-condição | • O jogador deve estar logado na plataforma. <br/> • O jogo deve estar no catálogo da plataforma. |
+| Pré-condição | • O jogador deve estar logado na plataforma <br/> • O jogo deve estar no catálogo da plataforma |
 | Pós-condição | |
-| Fluxo Principal | 1. O jogador procura o jogo manualmente no catálogo ou pesquisa o título pela barra de pesquisa. <br/> 2. O jogador seleciona o jogo <br/> 3. Na página do jogo, o jogador seleciona a opção de adicionar o jogo ao carrinho. |
+| Fluxo Principal | 1. O jogador procura o jogo manualmente no catálogo ou pesquisa o título pela barra de pesquisa. <br/> 2. O jogador seleciona o jogo <br/> 3. Na página do jogo, o jogador seleciona a opção de adicionar o jogo ao carrinho |
 | Fluxo Alternativo | |
-| Fluxo de Exceção | • 1a. Se o jogo em específico não estiver cadastrado na plataforma, o sistema deve exibir uma mensagem para avisar que o jogo não foi encontrado. <br/> • O fluxo retorna para o passo 1 do fluxo principal. |
+| Fluxo de Exceção | • 1a. Se o jogo em específico não estiver cadastrado na plataforma, o sistema deve exibir uma mensagem para avisar que o jogo não foi encontrado <br/> • O fluxo retorna para o passo 1 do fluxo principal |
 
 ***
 
@@ -90,8 +90,8 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Função | Permite a troca de jogos entre amigos dentro da plataforma. |
 | Atores | Jogador |
 | Pré-condição | • O jogador deve estar autenticado no sistema <br/> • O jogador deve possui o usuário com o qual quer trocar o jogo em sua lista de amigos <br/> • Ambos os jogados devem possuir os jogos que querem trocar em sua biblioteca |
-| Pós-condição | • O sistema registra a troca de jogos <br/> • O jogo que o jogador A ofereceu para o jogador B é removido da biblioteca do jogador A e adicionado à biblioteca do jogador B, enquanto que o mesmo ocorre para o jogo proposto pelo jogador B ao jogador A. |
-| Fluxo Principal | 1. O jogador seleciona a opção de trocar jogo. <br/> 2. O sistema exibe a lista de amigos do jogador e pede para ele selecionar o amigo com o qual deseja realizar a troca. <br/>  3. O jogador seleciona o amigo. <br/> 4. O jogador escolhe o jogo que deseja enviar para o amigo e qual jogo deseja receber. <br/> 5. O jogador seleciona para enviar a solicitação. <br/> 6. O sistema envia a solicitação para o amigo do jogador. <br/> 7. O amigo do jogador aceita a solicitação. <br/> 8. O sistema realiza e registra a troca de jogos. <br/> 9. O sistema exibe uma mensagem dizendo que a troca foi realizada para ambos usuários. <br/> 10. Os jogos são trocados entre as bibliotecas de ambos usuários. |
+| Pós-condição | • O sistema registra a troca de jogos <br/> • O jogo que o jogador A ofereceu para o jogador B é removido da biblioteca do jogador A e adicionado à biblioteca do jogador B, enquanto que o mesmo ocorre para o jogo proposto pelo jogador B ao jogador A |
+| Fluxo Principal | 1. O jogador seleciona a opção de trocar jogo <br/> 2. O sistema exibe a lista de amigos do jogador e pede para ele selecionar o amigo com o qual deseja realizar a troca <br/>  3. O jogador seleciona o amigo <br/> 4. O jogador escolhe o jogo que deseja enviar para o amigo e qual jogo deseja receber <br/> 5. O jogador seleciona para enviar a solicitação <br/> 6. O sistema envia a solicitação para o amigo do jogador <br/> 7. O amigo do jogador aceita a solicitação <br/> 8. O sistema realiza e registra a troca de jogos <br/> 9. O sistema exibe uma mensagem dizendo que a troca foi realizada para ambos usuários. <br/> 10. Os jogos são trocados entre as bibliotecas de ambos usuários |
 | Fluxo Alternativo | • 7a. O amigo recusa a proposta de troca e enviar uma nova proposta <br/> • Retorna ao passo 6 do fluxo principal |
 | Fluxo de Exceção | • 8a. Se houver um erro ao se conectar com o servidor para realizar a troca o sistema exibe uma mensagem ao jogador que enviou a solicitação dizendo que houve um erro e pedindo para tentar novamente <br/> • Retorna ao passo 4 do fluxo principal |
 
@@ -103,9 +103,9 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Atores | Jogador |
 | Pré-condição | • O jogador tem que estar autenticado no sistema <br/> • O jogo tem que pertencer a biblioteca do jogador |
 | Pós-condição | |
-| Fluxo Principal | 1. O jogador acessa a sua biblioteca de jogos. <br/> 2. O jogador seleciona o jogo que ele deseja jogar e clica nele e aparecera uma tela onde tem o botão de jogar. <br/> 3. O jogador tem a opção de clicar no botão jogar. <br/> 4. O jogo vai abrir caso o jogador clique em jogar. <br/> 5. O jogador começa a jogar o jogo. |
+| Fluxo Principal | 1. O jogador acessa a sua biblioteca de jogos. <br/> 2. O jogador seleciona o jogo que ele deseja jogar e clica nele e aparecera uma tela onde tem o botão de jogar <br/> 3. O jogador tem a opção de clicar no botão jogar <br/> 4. O jogo vai abrir caso o jogador clique em jogar. <br/> 5. O jogador começa a jogar o jogo |
 | Fluxo Alternativo | • 3a. Caso o jogador não queira jogar o jogo selecionado ele pode clicar no botão voltar que redireciona o jogador para a biblioteca onde ele pode selecionar o mesmo jogo ou algum outro jogo ele volta <br/> • Retorna ao passo 1 do fluxo principal |
-| Fluxo de Exceção | • 4a. Caso ocorra um erro na inicialização do jogo, o sistema exibirá uma mensagem dizendo que ocorreu um erro. <br/> • Retorna o passo 2 do fluxo principal |
+| Fluxo de Exceção | • 4a. Caso ocorra um erro na inicialização do jogo, o sistema exibirá uma mensagem dizendo que ocorreu um erro <br/> • Retorna o passo 2 do fluxo principal |
 
 ***
 
@@ -115,7 +115,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Atores | Jogador |
 | Pré-condição | • O jogador tem que estar autenticado no sistema. <br/> • O usuário cujo jogador quer adicionar como amigo deve possuir uma conta no sistema |
 | Pós-condição | • O jogador passa aparecer na lista de amigos |
-| Fluxo Principal | 1. O jogador deve clicar na aba amigos onde ele é redirecionado para uma pagina que aparece a lista de amigos, pedidos de amizades e opção um botão para buscar outros jogadores registrados no sistema. <br/> 2. O jogador vai clicar em buscar usuários e vai aparecer um lugar pra ele digitar o nome do jogador que ele deseja adicionar como amigo. <br/> 3. O jogador vai digitar o nome do jogador e vai clicar em buscar. <br/> 4. Após a busca é só clicar em enviar solicitação de amizade. <br/> 5. Caso ocorra tudo certo o jogador adicionado irá aparecer na lista de amigos. |
+| Fluxo Principal | 1. O jogador deve clicar na aba amigos onde ele é redirecionado para uma pagina que aparece a lista de amigos, pedidos de amizades e opção um botão para buscar outros jogadores registrados no sistema <br/> 2. O jogador vai clicar em buscar usuários e vai aparecer um lugar pra ele digitar o nome do jogador que ele deseja adicionar como amigo <br/> 3. O jogador vai digitar o nome do jogador e vai clicar em buscar <br/> 4. Após a busca é só clicar em enviar solicitação de amizade <br/> 5. Caso ocorra tudo certo o jogador adicionado irá aparecer na lista de amigos |
 | Fluxo Alternativo | |
 | Fluxo de Exceção | • 3a. Caso o jogador digite um nome de jogador que não existe irá aparecer que não existe nenhum jogador com esse nome. <br/>  • 3b. O jogador pode escrever outro nome e realizar a busca novamente. <br/> • Retorna ao passo 3 do fluxo principal do fluxo |
 
@@ -141,7 +141,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Pós-condição | • Uma nova build do jogo está publicada, substituindo a versão antiga nas bibliotecas dos jogadores e sendo agora a versão vendida. |
 | Fluxo Principal | 1. O desenvolvedor acessa a lista de jogos em que ele está listado como desenvolvedor <br/> 2. O desenvolvedor seleciona o jogo que deseja atualizar <br/> 3. O desenvolvedor seleciona a opção de atualizar jogo <br/> 4. O desenvolvedor publica a versão nova do jogo <br/> 5. O sistema registra a nova versão do jogo e substitui a anterior <br/> 6. A nova versão do jogo passa a ser a disponível na biblioteca dos jogadores e no catálogo de jogos |
 | Fluxo Alternativo | |
-| Fluxo de Exceção | • 1a. Os servidores da loja estão em manutenção, e por isso o desenvolvedor não consegue enviar à nova build do jogo para substituir a antiga. |
+| Fluxo de Exceção | • 1a. Os servidores da loja estão em manutenção, e por isso o desenvolvedor não consegue enviar à nova build do jogo para substituir a antiga |
 
 ***
 
@@ -149,9 +149,9 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | --- | --- |
 | Função | Permite que a publisher cadastre um novo jogo na plataforma |
 | Atores | Publisher |
-| Pré-condição | • A publisher deve estar logada no sistema para realizar o cadastro. <br/> • O jogo a ser adicionado não deve estar cadastrado no sistema. |
-| Pós-condição | • O sistema salva os dados do jogo registrado no banco de dados. <br/> • O jogo é adicionado no catálogo da plataforma. |
-| Fluxo Principal | 1. A publisher acessa a funcionalidade “Cadastrar Jogo” <br/> 2. O sistema solicita as informações sobre o jogo e o abre um campo para envio do arquivo (título, descrição, banner, nome dos desenvolvedores ou equipe desenvolvedora, valor). <br/> 3. A publisher confirma o cadastro do jogo. <br/> 4. O sistema realiza a validação dos dados <br/> 5. O sistema salva os dados e adiciona o jogo ao catálogo. <br/> 6. O sistema envia confirmação de cadastro a publisher. |
+| Pré-condição | • A publisher deve estar logada no sistema para realizar o cadastro. <br/> • O jogo a ser adicionado não deve estar cadastrado no sistema |
+| Pós-condição | • O sistema salva os dados do jogo registrado no banco de dados. <br/> • O jogo é adicionado no catálogo da plataforma |
+| Fluxo Principal | 1. A publisher acessa a funcionalidade “Cadastrar Jogo” <br/> 2. O sistema solicita as informações sobre o jogo e o abre um campo para envio do arquivo (título, descrição, banner, nome dos desenvolvedores ou equipe desenvolvedora, valor). <br/> 3. A publisher confirma o cadastro do jogo. <br/> 4. O sistema realiza a validação dos dados <br/> 5. O sistema salva os dados e adiciona o jogo ao catálogo. <br/> 6. O sistema envia confirmação de cadastro a publisher |
 | Fluxo Alternativo | |
 | Fluxo de Exceção | • 4a. Se a publisher não preencher todas as informações solicitadas para a realização do cadastro, o sistema exibe uma mensagem informando que o usuário precisa preencher todas as informações e destaca que alguns campos estão vazios <br/> • O fluxo retorna ao passo 2 do fluxo principal. <br/> • 4b. Se a conexão do sistema com o servidor falhar, o sistema exibe uma mensagem indicando que houve erro de conexão. <br/> • O fluxo retorna ao passo 3 do fluxo principal |
 
@@ -165,6 +165,18 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Pós-condição | |
 | Fluxo Principal | 1. A publisher procura o jogo desejado manualmente pelo catálogo ou pesquisa o título pela barra de pesquisa <br/> 2. O funcionário da publisher seleciona o jogo, desta forma indo para a página do jogo. <br/> 3. Na página do jogo, a publisher consegue visualizar quantas vezes o jogo foi comprado |
 | Fluxo Alternativo | |
-| Fluxo de Exceção | • 2a. Se o jogo em específico não estiver cadastrado na plataforma, o sistema deve exibir uma mensagem para avisar que o jogo não foi encontrado. <br/> • O fluxo retorna para o passo 2 do fluxo principal. |
+| Fluxo de Exceção | • 2a. Se o jogo em específico não estiver cadastrado na plataforma, o sistema deve exibir uma mensagem para avisar que o jogo não foi encontrado. <br/> • O fluxo retorna para o passo 2 do fluxo principal |
+
+***
+
+| Identificação | UC17 - Verificar histórico de compras |
+| --- | --- |
+| Função | Permite que o jogador visualize todas as operações feitas com relação aos jogos |
+| Atores | Jogador |
+| Pré-condição | • O jogador precisa estar autenticado no sistema |
+| Pós-condição | |
+| Fluxo Principal | 1. O jogador acessa o perfil <br/> 2. O jogador seleciona a opção de verificar histórico <br/> 3. O jogador consegue visualizar o histórico de operações realizadas na plataforma |
+| Fluxo Alternativo | |
+| Fluxo de Exceção | • 3a. Se o jogador não possuir nenhuma operação com relação aos jogos, sejam elas compra ou troca, o sistema fornece uma mensagem de "vazio" <br/> • Retorna ao passo 1 do fluxo principal |
 
 ***
