@@ -84,3 +84,4 @@ Existem diversos outros sistemas de comercio digital, sendo assim ao invés de c
 * RN8 - O jogador só pode enviar solicitação de amizade para outro jogador cadastrado (RF6).
 * RN9 - O jogador não pode enviar múltiplas solicitações de amizade para um outro mesmo jogador (RF6).
 * RN10 - Somente o desenvolvedor cujo nome foi vinculado ao jogo pela publisher pode atualizar os arquivos desse jogo (RF16).
+* RN11 - Somente a publisher que publicou o jogo pode verificar o registro de vendas de tal jogo (RF10)
