@@ -1,10 +1,13 @@
-## FOLHA DE CONTROLE DE REVISÕES
+# Modelagem de Domínio
+### FOLHA DE CONTROLE DE REVISÕES
 | Número da versão | Data de emissão | Registro de modificações |
 | --- | ---| --- |
 | 1.02 | 03/10/2025 | Criação de nova regra de negócio: <br/> RN11 – Somente a Publisher que publicou o jogo pode verificar o registro de vendas de tal jogo |
 
 ### Diagrama de Domínio
+![NightSky_Software](https://github.com/user-attachments/assets/407773b3-76c0-4318-baae-bd25f0d4781b)
 
+***
 
 ### Rastreabilidade das Classes Conceituais
 | Classe | Atributos | Requisitos Funcionais | Casos de Uso |
@@ -24,3 +27,28 @@
 | Relatório_Vendas | Titulo_jogo, <br/> Valor_do_jogo, <br/> Numero_vendas | RF10 | UC-16 |
 | Pagamento | Tipo_pagamento, <br/> Data_pagamento | RF3 | UC-06, UC-10, UC-11, UC-12 |
 
+***
+
+### Relacionamento entre Classes e Regras de Negócio
+| Relacionamento | Multiplicidade | Regra de Negócio |
+| --- | --- | --- |
+| Jogador – Amigo (adiciona) | 0..*  | RN8, RN9 |
+| Jogador - Jogo (joga) | 0..* | RN1 |
+| Jogador – Histórico_compra (visualiza) | 1 | RN4 |
+| Jogador – Biblioteca (acessa) | 1 | RN5 |
+| Carrinho – Jogo (contém) | 0..* | --- |
+| Desenvolvedor – Atualização (faz) | 0..* | RN10 |
+| Publisher – Jogo (publica) | 0..*  | RN3 |
+| Pagamento – Historico_compra (gera) | 1 | RN4 |
+| Atualização – Jogo (atualiza) | 1 | RN10 |
+| Jogador – Avaliação (faz) | 0..* | RN7 |
+| Jogo – Avaliação (possui) | 0..*  | RN7 |
+| Jogador – Pagamento (efetiva) | 0..* | RN4 |
+| Biblioteca – Jogo (possui) | 0..* | RN5 |
+| Carrinho – Compra (permite) | 1..* | RN1 |
+| Compra – Pagamento (libera) | 1 | RN4 |
+| Jogador – Troca (solicita) | 1 | RN5 |
+| Amigo – Troca (aceita) | 1 | RN6 |
+| Troca – Biblioteca (altera) | 2..2 | RN6 |
+| Publisher – Relatório_Vendas (visualiza) | 0..* | RN11 |
+| Troca – Historico_Compra (gera) | 1 | RN4 |
