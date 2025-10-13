@@ -17,18 +17,18 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | RF13 | UC-03 |
 | RF04 | UC-04 |
 | RF04 | UC-05 |
-| RF02 | UC-06 |
-| RF09 | UC-07 |
-| RF14 | UC-08 |
-| RF06 | UC-09 |
+| RF03 | UC-06 |
+| RF08 | UC-07 |
+| RF13 | UC-08 |
+| RF05 | UC-09 |
 | RF02 | UC-10 |
 | RF02 | UC-11 |
 | RF02 | UC-12 |
-| RF15 | UC-13 |
-| RF16 | UC-14 |
-| RF13 | UC-15 |
-| RF10 | UC-16 |
-| RF11 | UC-17 |
+| RF14 | UC-13 |
+| RF15 | UC-14 |
+| RF12 | UC-15 |
+| RF09 | UC-16 |
+| RF10 | UC-17 |
 
 
 ### Descrição dos Casos de Uso
