@@ -12,19 +12,19 @@
 ### Rastreabilidade das Classes Conceituais
 | Classe | Atributos | Requisitos Funcionais | Casos de Uso |
 | --- | --- | --- | --- |
-| Jogador | Nome_jogador, <br/> Email_jogador, <br/> Senha_jogador, <br/> Carteira | RF1, RF2, RF3, RF6, RF8, RF11, RF15 | UC-01, UC-02, UC-09, UC-17, UC-13 |
-| Desenvolvedor | Nome_dev, <br/> Email_dev, <br/> Senha_dev | RF1, RF2, RF16  | UC-01, UC-02, UC-14 |
-| Publisher | Nome_publisher, <br/> CNPJ, <br/> Email_publisher, <br/> Senha_dev | RF1, RF2, RF10, RF12 | UC-01, UC-02, UC-16 |
-| Jogo | Titulo_jogo, <br/> Data_lançamento, <br/> Preço, <br/> Categoria | RF13, RF14 | UC-03, UC-08, UC-15 |
-| Biblioteca | Titulo_jogo, <br/> Qtd_jogo | RF14 | UC-08 |
-| Historico_compra | Titulo_jogo, <br/> Data_compra, <br/> Tipo_pagamento, Valor_do_jogo | RF11 | UC-17 |
-| Avaliação | Titulo_avaliação, <br/> Data_avaliação, <br/> Tipo_avaliação, <br/> Dissertação | RF15 | UC-13 |
-| Amigo | Nome_amigo, <br/> Qtd_amigo | RF6, RF7 | UC-09 |
+| Jogador | Nome_jogador, <br/> Email_jogador, <br/> Senha_jogador, <br/> Carteira | RF1, RF2, RF3, RF5, RF7, RF10, RF14 | UC-01, UC-02, UC-09, UC-17, UC-13 |
+| Desenvolvedor | Nome_dev, <br/> Email_dev, <br/> Senha_dev | RF1, RF2, RF15  | UC-01, UC-02, UC-14 |
+| Publisher | Nome_publisher, <br/> CNPJ, <br/> Email_publisher, <br/> Senha_dev | RF1, RF2, RF9, RF11 | UC-01, UC-02, UC-16 |
+| Jogo | Titulo_jogo, <br/> Data_lançamento, <br/> Preço, <br/> Categoria | RF12, RF13 | UC-03, UC-08, UC-15 |
+| Biblioteca | Titulo_jogo, <br/> Qtd_jogo | RF13 | UC-08 |
+| Historico_compra | Titulo_jogo, <br/> Data_compra, <br/> Tipo_pagamento, Valor_do_jogo | RF10 | UC-17 |
+| Avaliação | Titulo_avaliação, <br/> Data_avaliação, <br/> Tipo_avaliação, <br/> Dissertação | RF14 | UC-13 |
+| Amigo | Nome_amigo, <br/> Qtd_amigo | RF5, RF6 | UC-09 |
 | Carrinho |Titulo_jogo, <br/> Valor_jogo, <br/> Total | RF4 | UC-05, UC-06 |
-| Atualização | Versão, <br/> Data_atualização, <br/> Titulo_atualização, <br/> Patch_note | RF16 | UC-14 |
+| Atualização | Versão, <br/> Data_atualização, <br/> Titulo_atualização, <br/> Patch_note | RF15 | UC-14 |
 | Compra | Titulo_jogo, <br/> Data_compra, <br/> Tipo_pagamento, <br/> Valor_do_jogo | RF3 | UC-06, UC-10, UC-11, UC-12 |
-| Troca | Id_troca, <br/> Jogo_oferecido, <br/> Jogo_requisitado, <br/> Nome_jogador, <br/> Nome_amigo | RF9 | UC-07 |
-| Relatório_Vendas | Titulo_jogo, <br/> Valor_do_jogo, <br/> Numero_vendas | RF10 | UC-16 |
+| Troca | Id_troca, <br/> Jogo_oferecido, <br/> Jogo_requisitado, <br/> Nome_jogador, <br/> Nome_amigo | RF8 | UC-07 |
+| Relatório_Vendas | Titulo_jogo, <br/> Valor_do_jogo, <br/> Numero_vendas | RF9 | UC-16 |
 | Pagamento | Tipo_pagamento, <br/> Data_pagamento | RF3 | UC-06, UC-10, UC-11, UC-12 |
 
 ***
