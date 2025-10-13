@@ -43,18 +43,17 @@ Existem diversos outros sistemas de comercio digital, sendo assim ao invés de c
 * RF2 - O sistema deve permitir o login para o desenvolvedor, jogador e publisher.
 * RF3 - O sistema deve permitir o jogador efetuar a compra dos jogos através de um dos 3 métodos de pagamento disponíveis, sendo eles: pix, cartão de crédito e boleto.
 * RF4 - O sistema deve ter um carrinho de compras, onde o cliente poderá realizar a compra de múltiplos jogos de uma só vez.
-* RF5 - O sistema deve permitir o usuário escolher se vai comprar um jogo para si mesmo ou para um amigo adicionado na lista de amigos.
-* RF6 - O sistema deve permitir ao jogador adicionar outra pessoa como amigo, desde que esta já esteja cadastrada na plataforma.
-* RF7 - O sistema deve possuir uma lista de amigos.
-* RF8 - O sistema deve possuir uma carteira para o jogador.
-* RF9 - O sistema deve permitir a troca de jogos comprados entre amigos.
-* RF10 - O sistema deve permitir a publisher visualizar o número de vendas de seus jogos.
-* RF11 - O sistema deve permitir a visualização do histórico de transações.
-* RF12 – O Sistema deve permitir a publisher a cadastrar um novo jogo na Plataforma.
-* RF13 - O sistema deve permitir que o usuário pesquise jogos dentro da loja digital a partir de palavras-chave inseridas em um campo de busca, retornando uma lista de resultados que contenha o título do jogo ou resultados similares.
-* RF14 - O sistema deve permitir o jogador possa jogar os títulos que ele tenha comprado/adicionado à sua biblioteca.
-* RF15 - O sistema deve permitir o usuário escrever avaliações dos jogos que comprou.
-* RF16 - O sistema deve permitir que o(s) desenvolvedor(es) façam atualizações dos seus jogos.
+* RF5 - O sistema deve permitir ao jogador adicionar outra pessoa como amigo, desde que esta já esteja cadastrada na plataforma.
+* RF6 - O sistema deve possuir uma lista de amigos.
+* RF7 - O sistema deve possuir uma carteira para o jogador.
+* RF8 - O sistema deve permitir a troca de jogos comprados entre amigos.
+* RF9 - O sistema deve permitir a publisher visualizar o número de vendas de seus jogos.
+* RF10 - O sistema deve permitir a visualização do histórico de transações.
+* RF11 – O Sistema deve permitir a publisher a cadastrar um novo jogo na Plataforma.
+* RF12 - O sistema deve permitir que o usuário pesquise jogos dentro da loja digital a partir de palavras-chave inseridas em um campo de busca, retornando uma lista de resultados que contenha o título do jogo ou resultados similares.
+* RF13 - O sistema deve permitir o jogador possa jogar os títulos que ele tenha comprado/adicionado à sua biblioteca.
+* RF14 - O sistema deve permitir o usuário escrever avaliações dos jogos que comprou.
+* RF15 - O sistema deve permitir que o(s) desenvolvedor(es) façam atualizações dos seus jogos.
 
 ### Requisitos Não Funcionais
 * RNF1 – O sistema deve possuir capacidade inicial de 10.000 usuários simultâneos sem afetar negativamente o desempenho.
@@ -76,12 +75,12 @@ Existem diversos outros sistemas de comercio digital, sendo assim ao invés de c
 ### Regras de Negócio
 * RN1 – Um jogo só pode ser comprado uma vez por conta (RF4).
 * RN2 – Um e-mail só pode estar vinculado a um e apenas um usuário cadastrado (RF1).
-* RN3 – Novos jogos só podem ser adicionados ao catalogo pelas publishers (RF12).
-* RN4 – Toda transação feita pelo usuário deve ser registrada com data e hora (RF11).
-* RN5 – Um usuário só pode realizar a troca de um jogo que ele possui na biblioteca (RF8).
-* RN6 – A troca deve ser aceita por ambos usuários para ser realizada (RF8).
-* RN7 - O jogador só pode avaliar um jogo que ele possuir em sua biblioteca (RF15).
-* RN8 - O jogador só pode enviar solicitação de amizade para outro jogador cadastrado (RF6).
-* RN9 - O jogador não pode enviar múltiplas solicitações de amizade para um outro mesmo jogador (RF6).
-* RN10 - Somente o desenvolvedor cujo nome foi vinculado ao jogo pela publisher pode atualizar os arquivos desse jogo (RF16).
-* RN11 - Somente a publisher que publicou o jogo pode verificar o registro de vendas de tal jogo (RF10)
+* RN3 – Novos jogos só podem ser adicionados ao catalogo pelas publishers (RF11).
+* RN4 – Toda transação feita pelo usuário deve ser registrada com data e hora (RF10).
+* RN5 – Um usuário só pode realizar a troca de um jogo que ele possui na biblioteca (RF7).
+* RN6 – A troca deve ser aceita por ambos usuários para ser realizada (RF7).
+* RN7 - O jogador só pode avaliar um jogo que ele possuir em sua biblioteca (RF14).
+* RN8 - O jogador só pode enviar solicitação de amizade para outro jogador cadastrado (RF5).
+* RN9 - O jogador não pode enviar múltiplas solicitações de amizade para um outro mesmo jogador (RF5).
+* RN10 - Somente o desenvolvedor cujo nome foi vinculado ao jogo pela publisher pode atualizar os arquivos desse jogo (RF15).
+* RN11 - Somente a publisher que publicou o jogo pode verificar o registro de vendas de tal jogo (RF9)
