@@ -6,8 +6,7 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 ***
 
 ### Diagrama
-<img width="796" height="816" alt="CASOS DE USO DEF" src="https://github.com/user-attachments/assets/a29f16fa-ff29-4894-9cc5-4d2a5c7d7187" />
-
+<img width="920" height="822" alt="CASOS DE USO DEF" src="https://github.com/user-attachments/assets/2b73a7d4-2a38-4591-9ab6-7cfbde3c8a36" />
 
 ### Tabela de Rastreabilidade: Requisitos vs Casos de Uso
 | Requisito | Caso de Uso |
@@ -182,3 +181,13 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Fluxo de Exceção | • 3a. Se o jogador não possuir nenhuma operação com relação aos jogos, sejam elas compra ou troca, o sistema fornece uma mensagem de "vazio" <br/> • Retorna ao passo 1 do fluxo principal |
 
 ***
+
+| Identificação | UC18 - Adicionar dinheiro na CarteiraNS |
+| --- | --- |
+| Função | Permite que a o jogador transfira dinheiro da conta bancária para a carteira virtual da plataforma |
+| Atores | Jogador |
+| Pré-condição | • O jogador precisa estar autenticado no sistema |
+| Pós-condição | |
+| Fluxo Principal | 1. O jogador acessa seleciona opção carteira na página inicial plataforma <br/> 2. O jogador seleciona ou digita o valor que deseja colocar na carteira <br/> 3. O jogador confirma seleciona a forma de pagamento (pix, boleto ou cartão de crédito) <br/> 4. O jogador confirma a ação |
+| Fluxo Alternativo | 1a. O jogador também pode acessar a carteira através da página de perfil do jogador |
+| Fluxo de Exceção | • 3a. Caso o jogador selecione a opção cartão de crédito sem possuir um cartão cadastrado na plataforma em seu perfil, ele deve realizar o cadastro do cartão antes de prosseguir com a transferência |
