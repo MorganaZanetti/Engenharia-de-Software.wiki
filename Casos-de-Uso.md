@@ -188,6 +188,6 @@ Casos de uso são descrições de como os utilizadores (ou outros sistemas) inte
 | Atores | Jogador |
 | Pré-condição | • O jogador precisa estar autenticado no sistema |
 | Pós-condição | |
-| Fluxo Principal | 1. O jogador acessa seleciona opção carteira na página inicial plataforma <br/> 2. O jogador seleciona ou digita o valor que deseja colocar na carteira <br/> 3. O jogador confirma seleciona a forma de pagamento (pix, boleto ou cartão de crédito) <br/> 4. O jogador confirma a ação |
+| Fluxo Principal | 1. O jogador acessa seleciona opção carteira na página inicial plataforma <br/> 2. O jogador seleciona ou digita o valor que deseja colocar na carteira <br/> 3. O jogador confirma seleciona a forma de pagamento (pix ou cartão de crédito) <br/> 4. O jogador confirma a ação |
 | Fluxo Alternativo | 1a. O jogador também pode acessar a carteira através da página de perfil do jogador |
 | Fluxo de Exceção | • 3a. Caso o jogador selecione a opção cartão de crédito sem possuir um cartão cadastrado na plataforma em seu perfil, ele deve realizar o cadastro do cartão antes de prosseguir com a transferência |
