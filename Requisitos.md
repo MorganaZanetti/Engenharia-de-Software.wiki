@@ -41,7 +41,7 @@ Existem diversos outros sistemas de comercio digital, sendo assim ao invés de c
 ### Requisitos Funcionais
 * RF1 - O sistema deve permitir o cadastro para o desenvolvedor, jogador e publisher.
 * RF2 - O sistema deve permitir o login para o desenvolvedor, jogador e publisher.
-* RF3 - O sistema deve permitir o jogador efetuar a compra dos jogos através de um dos 3 métodos de pagamento disponíveis, sendo eles: pix, cartão de crédito e boleto.
+* RF3 - O sistema deve permitir o jogador efetuar a compra dos jogos através de um dos 4 métodos de pagamento disponíveis, sendo eles: pix, cartão de crédito, boleto e carteiraNS.
 * RF4 - O sistema deve ter um carrinho de compras, onde o cliente poderá realizar a compra de múltiplos jogos de uma só vez.
 * RF5 - O sistema deve permitir ao jogador adicionar outra pessoa como amigo, desde que esta já esteja cadastrada na plataforma.
 * RF6 - O sistema deve possuir uma lista de amigos.
