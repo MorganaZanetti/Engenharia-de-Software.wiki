@@ -45,7 +45,7 @@ Existem diversos outros sistemas de comercio digital, sendo assim ao invés de c
 * RF4 - O sistema deve ter um carrinho de compras, onde o cliente poderá realizar a compra de múltiplos jogos de uma só vez.
 * RF5 - O sistema deve permitir ao jogador adicionar outra pessoa como amigo, desde que esta já esteja cadastrada na plataforma.
 * RF6 - O sistema deve possuir uma lista de amigos.
-* RF7 - O sistema deve possuir uma carteira para o jogador.
+* RF7 - O sistema deve possuir uma carteira para o jogador que o próprio pode colocar dinheiro através de PIX ou cartão de crédito.
 * RF8 - O sistema deve permitir a troca de jogos comprados entre amigos.
 * RF9 - O sistema deve permitir a publisher visualizar o número de vendas de seus jogos.
 * RF10 - O sistema deve permitir a visualização do histórico de transações.
