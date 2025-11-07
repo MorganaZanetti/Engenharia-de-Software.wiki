@@ -42,6 +42,7 @@ Processos de Negócio descrevem os processos essenciais, que entregam valor dire
 
 #### Processo: Adicionar amigos
 <img width="1304" height="283" alt="image"src="https://github.com/user-attachments/assets/6be27f9f-3a10-45b6-af36-fbb6796ab3fd" /> 
+![Captura de tela_7-11-2025_142319_viewer diagrams net](https://github.com/user-attachments/assets/143f6418-824f-4bd6-9189-e089416aab56)
 
 #### Processo: Comprar jogo
 <img width="1378" height="421" alt="image" src="https://github.com/user-attachments/assets/f1e0d044-38e0-4c8c-ae8b-b89545bd3d24" />
