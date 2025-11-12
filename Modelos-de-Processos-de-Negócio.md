@@ -1,4 +1,4 @@
-# Modelos de Processos de Negócio
+# Processos de Negócio
 
 #### O que é um processo?
 <p align="justify">
