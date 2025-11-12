@@ -1,4 +1,4 @@
-# Planejamento Ágil
+## Planejamento Ágil
 
 ### Product Backlog
 | ID | Descrição da Histórias |
