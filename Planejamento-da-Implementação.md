@@ -24,8 +24,7 @@
 ### Priorização MOSCOW
 | ID | História de Usuário | Categoria MOSCOW | Justificativa da Prioridade | Dependências |
 | --- | --- | --- | --- | --- |
-| HU1 | Como jogador, desenvolvedor, publisher, quero realizar o cadastro da minha conta no sistema para poder navegar pelo
-NightSKY | Deve ter | É essencial para acessar as funcionalidades do sistema | --- |
+| HU1 | Como jogador, desenvolvedor, publisher, quero realizar o cadastro da minha conta no sistema para poder navegar pelo NightSKY | Deve ter | É essencial para acessar as funcionalidades do sistema | --- |
 | HU2 | Como jogador, desenvolvedor, publisher, quero realizar o login na minha conta para poder utilizar as funcionalidades da plataforma NightSKY | Deve ter | É essencial para acessar as funcionalidades do sistema | HU1 |
 | HU3 | Como jogador quero realizar a compra de jogos através de vários métodos de pagamento porque quero poder jogar jogos | Deve ter | É o propósito principal do produto, sem ele não faz sentido | HU2 |
 | HU4 | Como jogador, quero ter à disposição um carrinho de compras para efetuar a compra de múltiplos jogos de uma só vez | Deve ter | Essencial, pois o jogador consegue adicionar múltiplos jogos à sua biblioteca com o carrinho | HU2, HU3 |
