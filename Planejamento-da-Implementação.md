@@ -5,7 +5,7 @@
 | --- | --- |
 | HU1 | Como jogador, desenvolvedor, publisher, quero realizar o cadastro da minha conta no sistema para poder navegar pela plataforma NightSKY |
 | HU2 | Como jogador, desenvolvedor, publisher, quero realizar o login na minha conta para poder utilizar as funcionalidades da plataforma NightSKY |
-| HU3 | Como jogador quero realizar a compra de jogos através de vários métodos de pagamento para conseguir realizar a compra dos jogos os quais quero jogar |
+| HU3 | Como jogador, quero adicionar jogos na minha biblioteca pessoal, para que eu possa visualizá-los e trocá-los com outros jogadores |
 | HU4 | Como jogador, quero ter à disposição um carrinho de compras para efetuar a compra de múltiplos jogos de uma só vez |
 | HU5 | Como jogador, quero adicionar outro jogador a minha lista de amigos para poder me conectar com novos jogadores |
 | HU6 | Como jogador, quero possuir uma lista de amigos para que eu possa verificar quais pessoas aceitaram minha solicitação de amizade |
@@ -13,7 +13,7 @@
 | HU8 | Como jogador espero poder realizar a troca de jogos para ter a oportunidade de jogar jogos novos sem gastar mais dinheiro na plataforma |
 | HU9 | Como publisher quero poder ver o número de vendas dos meus jogos, para saber se estão tendo bom desempenho na loja, e se devo alterar meus preços para conseguir mais vendas |
 | HU10 | Como jogador, quero poder acessar meu histórico de transações para visualizá-lo e compreender em detalhes minhas despesas |
-| HU11 | Como jogador, quero cadastrar jogos na minha biblioteca pessoal, para que eu possa visualizá-los e trocá-los com outros jogadores |
+| HU11 | Como publisher, quero poder cadastrar novos jogos em meu nome para que os jogadores possam visualiza-lo no catalogo. |
 | HU12 | Como jogador, quero poder usar a barra de pesquisa para pesquisar o nome do jogo que desejo para assim poder encontrar o jogo que desejo de forma rápida e fácil |
 | HU13 | Como jogador quero conseguir jogar os jogos que comprei, que estão em minha biblioteca |
 | HU14 | Como jogador espero poder avaliar os jogos que comprei para minha conta a fim de ajudar com o ecossistema existente entre jogadores e publisher |
@@ -26,15 +26,15 @@
 | --- | --- | --- | --- | --- |
 | HU1 | Como jogador, desenvolvedor, publisher, quero realizar o cadastro da minha conta no sistema para poder navegar pelo NightSKY | Deve ter | É essencial para acessar as funcionalidades do sistema | --- |
 | HU2 | Como jogador, desenvolvedor, publisher, quero realizar o login na minha conta para poder utilizar as funcionalidades da plataforma NightSKY | Deve ter | É essencial para acessar as funcionalidades do sistema | HU1 |
-| HU3 | Como jogador quero realizar a compra de jogos através de vários métodos de pagamento porque quero poder jogar jogos | Deve ter | É o propósito principal do produto, sem ele não faz sentido | HU2 |
-| HU4 | Como jogador, quero ter à disposição um carrinho de compras para efetuar a compra de múltiplos jogos de uma só vez | Deve ter | Essencial, pois o jogador consegue adicionar múltiplos jogos à sua biblioteca com o carrinho | HU2, HU3 |
+| HU3 |  Como jogador, quero adicionar jogos na minha biblioteca pessoal, para que eu possa visualizá-los e trocá-los com outros jogadores | Deve ter | É o propósito principal do produto, é necessário para demonstrar a biblioteca pessoal e realizar a troca de jogos. | HU2 |
+| HU4 | Como jogador, quero ter à disposição um carrinho de compras para efetuar a compra de múltiplos jogos de uma só vez | Poderia ter | Desejavel, pois o jogador consegue adicionar múltiplos jogos à sua biblioteca com o carrinho, mas não urgente. Pode ser adicionado no futuro. | HU2, HU3 |
 | HU5 | Como jogador, quero adicionar outro jogador a minha lista de amigos para poder me conectar com novos jogadores | Deve ter | Essencial, pois sem essa funcionalidade, é impossível realizar trocas de jogos | HU2 |
 | HU6 | Como jogador, quero possuir uma lista de amigos para que eu possa verificar quais pessoas aceitaram minha solicitação de amizade | Deve ter | Essencial, pois sem essa funcionalidade, é impossível realizar trocas de jogos | HU2, HU5 |
 | HU7 | Como jogador quero poder depositar dinheiro na carteira do jogador para facilitar a compra dos jogos e para jogar os jogos | Deveria ter | Importante para poder adicionar jogos à biblioteca | HU2 |
 | HU8 | Como jogador espero poder realizar a troca de jogos para ter a oportunidade de jogar jogos novos sem gastar mais dinheiro na plataforma | Deve ter | Essencial pois é a principal função (e diferencial) da aplicação | HU2, HU6, HU5 |
 | HU9 | Como publisher quero poder ver o número de vendas dos meus jogos, para saber se estão tendo bom desempenho na loja, e se devo alterar meus preços para conseguir mais vendas | Poderia ter | Desejável, pois a publisher pode desejar saber as informações comerciais a respeito de seus jogos publicados | HU2, HU11 |
 | HU10 | Como jogador, quero poder acessar meu histórico de transações para visualizá-lo e compreender em detalhes minhas despesas | Poderia ter  | Desejável, pois o jogador pode desejar saber quanto ele gastou | HU2, HU3 |
-| HU11 | Como jogador, quero cadastrar jogos na minha biblioteca pessoal, para que eu possa visualizá-los e trocá-los com outros jogadores | Deve ter | Essencial para que o jogador possa adicionar itens á biblioteca e realizar trocas | HU2 |
+| HU11 | Como publisher, quero poder cadastrar novos jogos em meu nome para que os jogadores possam visualiza-lo no catalogo. | Deve ter | Essencial para que novo jogos possam ser adicionados ao catalogo. | HU2 |
 | HU12 | Como jogador, quero poder usar a barra de pesquisa para pesquisar o nome do jogo que desejo para assim poder encontrar o jogo que desejo de forma rápida e fácil | Não terá agora | Não é necessário para a primeira versão, o jogador pode navegar apenas pelo catálogo | HU2, HU11 |
 | HU13 | Como jogador quero conseguir jogar os jogos que comprei, que estão em minha biblioteca | Deveria ter | Importante pois, por mais que, em uma aplicação real seja essencial, trata-se da parte mais complexa a respeito da aplicação, visto que dependeria do desenvolvimento de um jogo real | HU2, HU3 |
 | HU14 | Como jogador espero poder avaliar os jogos que comprei para minha conta a fim de ajudar com o ecossistema existente entre jogadores e publisher | Não terá agora | Fora do escopo atual, pois não afeta o sistema de trocas | HU2, HU3 |
@@ -47,12 +47,11 @@
 | --- | --- | --- |
 | HU1 | Como jogador, desenvolvedor, publisher, quero realizar o cadastro da minha conta no sistema para poder navegar pela plataforma NightSKY | ● Criar formulário de cadastro de usuário (frontend) <br> ● Criar endpoint para cadastro de usuário no sistema <br> ● Armazenar informações do usuário <br> ● Mensagem de cadastro concluído |
 | HU2 | Como jogador, desenvolvedor, publisher, quero realizar o login na minha conta para poder utilizar as funcionalidades da plataforma NightSKY | ● Criar formulario de login de usuário (frontend) <br> ● Busca informações do usuário no banco de dados <br> ● Mensagem de login efetuado com sucesso |
-| HU3 | Como jogador quero realizar a compra de jogos através de vários métodos de pagamento para conseguir realizar a compra dos jogos os quais quero jogar | ● Criar formulário do pedido (frontend) <br> ● Criar formulário de opções de pagamento (frontend) <br> ● Enviar dados do pedido para API de pagamento <br> ● A API de pagamento realizar o pagamento <br> ● A API de pagamento confirmar a realização do pagamento para o sistema <br> ● O sistema informar o usuário da confirmação do pagamento <br> ● O sistema enviar o produto para o usuário |
-| HU4 | Como jogador, quero ter à disposição um carrinho de compras para efetuar a compra de múltiplos jogos de uma só vez | ● Verifica no sistema qual o preço e nome dos jogos que estão no carrinho (backend) <br> ● Cria a página do carrinho com os itens que foram adicionados a ele e o preço total (frontend) |
+| HU3 | Como jogador, quero adicionar jogos na minha biblioteca pessoal, para que eu possa visualizá-los e trocá-los com outros jogadores | ● Mostrar página do jogo com botão "Adicionar a biblioteca" (frontend) <br> ● Ao clicar no botão o sistema salva os dados do jogo na biblioteca vinculada a esse jogador no banco de dados <br> ● Exibe a biblioteca com o novo jogo adicionado (frontend) |
 | HU5 | Como jogador, quero adicionar outro jogador a minha lista de amigos para poder me conectar com novos jogadores | ● Mostrar barra de pesquisa para procurar o jogador que deseja adicionar como amigo (frontend) <br> ● Verifica se o jogador está cadastrado no sistema (backend) <br> ● O sistema envia solicitação de amizade para o outro jogador |
 | HU6 | Como jogador, quero possuir uma lista de amigos para que eu possa verificar quais pessoas aceitaram minha solicitação de amizade | ● Procura no banco de dados os amigos desse jogador <br> ● Mostra uma lista que mostra os amigos adicionados (frontend) |
 | HU8 | Como jogador espero poder realizar a troca de jogos para ter a oportunidade de jogar jogos novos sem gastar mais dinheiro na plataforma | ● Criar pequeno menu dentro da lista de amigos para enviar proposta de troca como jogador 1 para o jogador 2 (frontend) <br> ● Criar endpoint para propostas de trocas no sistema (backend) <br> ● Armazenar proposta de troca no banco de dados <br> ● Atualizar número de propostas de troca enviadas para o jogador 2 (backend) <br> ● Mostrar a notificação no menu de amigos que há uma nova proposta de troca (frontend) <br> ● Disponibilizar botões na lista de amigos para aceitar ou rejeitar a proposta de troca (frontend) <br> ● Efetivar a troca (ou não) dos jogos baseado no botão que o jogador 2 apertou (backend) |
-| HU11 | Como jogador, quero cadastrar jogos na minha biblioteca pessoal, para que eu possa visualizá-los e trocá-los com outros jogadores | ● Criar formulaŕio de registro do jogo (frontend) <br> ● Criar endpoint para cadastro de jogo no sistema(backend) <br> ● Armazenar informações do jogo no banco de dados |
+| HU11 | Como publisher, quero poder cadastrar novos jogos em meu nome para que os jogadores possam visualiza-lo no catalogo | ● Criar formulaŕio de registro do jogo (frontend) <br> ● Criar endpoint para cadastro de jogo no sistema(backend) <br> ● Armazenar informações do jogo no banco de dados |
 
 ***
 
