@@ -58,11 +58,7 @@
 ### Critérios de Aceite
 | ID | História de Usuário (do MVP)  | Critério de Aceite (cenário feliz) |
 | --- | --- | --- |
-| HU1 | Como jogador, desenvolvedor, publisher, quero realizar o cadastro da minha conta no sistema para poder navegar pela plataforma NightSKY | Cenário: Cadastro bem sucedido de um usuário
-Dado que o usuário acessa a página de cadastro 
-Quando ele informa os dados necessários como: nome, email, senha e clica no botão “cadastrar”.
-Então o sistema deve registrar os dados do usuário e encaminhar o jogador para a pagina de catalogo.
- |
+| HU1 | Como jogador, desenvolvedor, publisher, quero realizar o cadastro da minha conta no sistema para poder navegar pela plataforma NightSKY | |
 | HU2 | Como jogador, desenvolvedor, publisher, quero realizar o login na minha conta para poder utilizar as funcionalidades da plataforma NightSKY | --- |
 | HU3 | Como jogador, quero adicionar jogos na minha biblioteca pessoal, para que eu possa visualizá-los e trocá-los com outros jogadores | --- |
 | HU4 | Como jogador, quero ter à disposição um carrinho de compras para efetuar a compra de múltiplos jogos de uma só vez | --- |
